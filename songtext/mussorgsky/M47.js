@@ -1,4 +1,4 @@
-songtext = [
+textArray = [
 {
 "composer":"Mussorgsky, Modest",
 "title":"Where Are You, Little Star?",
