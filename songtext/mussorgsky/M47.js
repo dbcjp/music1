@@ -21,6 +21,6 @@ Il' pokinula druga milovo,|おまえは愛する者、誠実な友を見捨て�
 druga milovo nenaglyadnovo?|誠実な友、おまえを想い焦がれるものを？
 
 Tucha chornaya skryla zvyozdochku,|しっと深い雲が小さな星を隠してしまった、
-zemlya khladnaya vzyala devitsu.|そして死が永遠に乙女をうばってしまった。
+zemlya khladnaya vzyala devitsu.|そして死が永遠に乙女をうばってしまった。`
 }
 ];
